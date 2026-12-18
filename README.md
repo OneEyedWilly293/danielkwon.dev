@@ -4,11 +4,7 @@ My portfolio, built as a room you can walk into: a desk at night, beside a windo
 
 **[Visit danielkwon.dev →](https://danielkwon.dev)**
 
-
-[portfolio.webm](https://github.com/user-attachments/assets/d775b3f3-6306-4ea0-8d04-a444e2c661a2)
-
-
-[![The desk at night: the computer, the cactus, the notepad, the cork board and the window](images/desk.jpg)](https://danielkwon.dev)
+https://github.com/user-attachments/assets/d775b3f3-6306-4ea0-8d04-a444e2c661a2
 
 > The source code is private. This repo shows what the site is, what it's built with, and how I built it with AI agents.
 
