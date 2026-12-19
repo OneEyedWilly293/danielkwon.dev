@@ -60,6 +60,8 @@ It works for every visitor, not just those on a fast machine:
 - **A fast first look.** A picture of the opening view shows while the room loads.
 - **Fallbacks.** If a file fails to load, the room still works, with generated rain, a drawn city or a simpler object.
 
+**Lighthouse (desktop, December 2026):** 100 for accessibility, best practices and SEO. Performance is in the 70s, the cost of setting up a real-time 3D room, but the first view still appears in about half a second with no layout shift.
+
 ## How I built it with AI agents
 
 I led the project, with Claude agents as the team that built it.
